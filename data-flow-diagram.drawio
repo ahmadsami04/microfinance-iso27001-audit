@@ -1,0 +1,67 @@
+<mxfile host="Electron">
+  <diagram name="MicroLend DFD" id="0">
+    <mxGraphModel dx="1776" dy="1079" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="b1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacing=10;dashed=1;strokeWidth=2;fillColor=none;fontSize=14;fontStyle=1;strokeColor=#388e3c;" value="Borrower device boundary (external device)" vertex="1">
+          <mxGeometry height="150" width="340" x="30" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="b2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacing=10;dashed=1;strokeWidth=2;fillColor=none;fontSize=14;fontStyle=1;strokeColor=#2563eb;" value="MicroLend server environment" vertex="1">
+          <mxGeometry height="650" width="670" x="490" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="b3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacing=10;dashed=1;strokeWidth=2;fillColor=none;fontSize=14;fontStyle=1;strokeColor=#c77700;" value="Third-party provider boundary" vertex="1">
+          <mxGeometry height="155" width="340" x="30" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="u" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;strokeWidth=2;fillColor=#eeeeee;strokeColor=#334155;" value="Borrowers&lt;br&gt;40,000 users" vertex="1">
+          <mxGeometry height="60" width="280" x="460" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="a" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;strokeWidth=2;fillColor=#e1f3df;strokeColor=#334155;" value="Android Application&lt;br&gt;SYS-02" vertex="1">
+          <mxGeometry height="65" width="230" x="85" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="w" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;strokeWidth=2;fillColor=#dae8fc;strokeColor=#334155;" value="Web Server&lt;br&gt;SYS-01" vertex="1">
+          <mxGeometry height="65" width="240" x="700" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="g" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;strokeWidth=2;fillColor=#dae8fc;strokeColor=#334155;" value="API Gateway&lt;br&gt;SYS-03" vertex="1">
+          <mxGeometry height="65" width="240" x="700" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="s" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;strokeWidth=2;fillColor=#dae8fc;strokeColor=#334155;" value="Backend Application Services&lt;br&gt;SYS-04" vertex="1">
+          <mxGeometry height="65" width="280" x="680" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="db" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;strokeWidth=2;fillColor=#dae8fc;strokeColor=#334155;shape=cylinder3;boundedLbl=1;" value="Database&lt;br&gt;SYS-05" vertex="1">
+          <mxGeometry height="65" width="240" x="700" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="p" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;strokeWidth=2;fillColor=#fff0d5;strokeColor=#334155;" value="Payment Processor&lt;br&gt;SYS-06" vertex="1">
+          <mxGeometry height="65" width="230" x="85" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="u" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=block;endArrow=block;strokeWidth=2;strokeColor=#334155;fontSize=12;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0.5;entryY=0;" target="a" value="Mobile interaction">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="u" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=block;endArrow=block;strokeWidth=2;strokeColor=#334155;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" target="w" value="Web requests / responses (HTTPS)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="a" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=block;endArrow=block;strokeWidth=2;strokeColor=#334155;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="g" value="Credentials, loan and repayment data (HTTPS)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="w" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=block;endArrow=block;strokeWidth=2;strokeColor=#334155;fontSize=12;labelBackgroundColor=#ffffff;" target="g" value="API requests / responses (HTTPS)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="g" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=block;endArrow=block;strokeWidth=2;strokeColor=#334155;fontSize=12;labelBackgroundColor=#ffffff;" target="s" value="Service requests / responses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="s" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=block;endArrow=block;strokeWidth=2;strokeColor=#334155;fontSize=12;labelBackgroundColor=#ffffff;" target="db" value="Borrower, loan and repayment records (read/write)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="s" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=block;endArrow=block;strokeWidth=2;strokeColor=#334155;fontSize=12;labelBackgroundColor=#ffffff;exitX=0;exitY=0.75;entryX=1;entryY=0.25;" target="p" value="Payment requests / transaction status (HTTPS)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note" parent="1" style="text;html=1;align=left;fontSize=13;fillColor=#647687;strokeColor=#314354;rounded=1;roundedPerimeter=1;fontColor=light-dark(#FFFFFF,#FFFFFF);" value="&amp;nbsp; Dashed lines = trust boundaries. Android app and payment integration remain in audit scope." vertex="1">
+          <mxGeometry height="25" width="550" x="20" y="865" as="geometry" />
+        </mxCell>
+        <mxCell id="6kxgm2O4cPXqGB8msuNr-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;" value="&lt;b&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;MicroLend - Data Flow Diagram (DFD)&lt;/font&gt;&lt;/b&gt;&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Microfinance Lending Platform (40,000 Borrowers)&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="1160" x="20" y="10" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

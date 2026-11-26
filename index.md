@@ -1,0 +1,79 @@
+---
+title: MicroLend | ISO 27001 Audit Readiness
+---
+
+# MicroLend
+
+### ISO/IEC 27001:2022 Audit Readiness Assessment
+
+**Ezitech Cybersecurity Internship Project**
+
+---
+
+## Project Overview
+
+MicroLend is a fictional microfinance lending platform
+serving 40,000 borrowers through web and Android
+applications.
+
+This project establishes an evidence-based approach
+to information security risk assessment and ISO 27001
+audit readiness.
+
+## Platform at a Glance
+
+| Attribute         | Details                          |
+| ----------------- | -------------------------------- |
+| Platform          | MicroLend                        |
+| Industry          | Microfinance and Digital Lending |
+| Borrowers         | 40,000                           |
+| Access Channels   | Web and Android                  |
+| System Components | 6                                |
+| Audit Standard    | ISO/IEC 27001:2022               |
+| Environment       | Fictional Case Study             |
+
+## Task 1 - Audit Scope and System Inventory
+
+| Document                                   | Description                                                            |
+| ------------------------------------------ | ---------------------------------------------------------------------- |
+| [System Inventory](inventory.html)         | System components, responsibilities, data flows and information assets |
+| [Audit Scope](scope.html)                  | Assessment boundaries, inclusions, exclusions and dependencies         |
+| [Data Flow Diagram](data-flow-diagram.svg) | Borrower data flows, system components and trust boundaries            |
+
+## Data Flow Diagram
+
+![MicroLend Data Flow Diagram](data-flow-diagram.svg)
+
+The diagram illustrates borrower data movement,
+system interactions and security trust boundaries.
+
+## Project Roadmap
+
+| Task | Deliverable                                  | Status      |
+| ---- | -------------------------------------------- | ----------- |
+| 1    | Audit Scope and System Inventory             | In Progress |
+| 2    | STRIDE Threat Modelling and Risk Ranking     | Pending     |
+| 3    | ISO 27001 Annex A Control Mapping            | Pending     |
+| 4    | Evidence Collection Pack                     | Pending     |
+| 5    | Executive Summary and Audit Readiness Report | Pending     |
+
+## Assessment Objectives
+
+- Protect borrower and financial information.
+- Identify information security threats and risks.
+- Map applicable ISO 27001 Annex A controls.
+- Establish verifiable audit evidence.
+- Communicate audit readiness to stakeholders.
+
+---
+
+## Disclaimer
+
+This project is an educational cybersecurity assessment
+based on a fictional organization. It contains no real
+borrower records, production credentials or confidential
+client information.
+
+It does not represent formal ISO 27001 certification.
+
+**Prepared for Ezitech Cybersecurity Internship.**
