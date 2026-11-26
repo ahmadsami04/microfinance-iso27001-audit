@@ -49,13 +49,13 @@ system interactions and security trust boundaries.
 
 ## Project Roadmap
 
-| Task | Deliverable                                  | Status      |
-| ---- | -------------------------------------------- | ----------- |
-| 1    | Audit Scope and System Inventory             | In Progress |
-| 2    | STRIDE Threat Modelling and Risk Ranking     | Pending     |
-| 3    | ISO 27001 Annex A Control Mapping            | Pending     |
-| 4    | Evidence Collection Pack                     | Pending     |
-| 5    | Executive Summary and Audit Readiness Report | Pending     |
+| Task | Deliverable                                  | Status    |
+| ---- | -------------------------------------------- | --------- |
+| 1    | Audit Scope and System Inventory             | Completed |
+| 2    | STRIDE Threat Modelling and Risk Ranking     | Pending   |
+| 3    | ISO 27001 Annex A Control Mapping            | Pending   |
+| 4    | Evidence Collection Pack                     | Pending   |
+| 5    | Executive Summary and Audit Readiness Report | Pending   |
 
 ## Assessment Objectives
 

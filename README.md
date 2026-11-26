@@ -18,12 +18,12 @@ serving 40,000 borrowers.
 
 ## Task 1 - Audit Scope and System Inventory
 
-| Deliverable          | Status             |
-| -------------------- | ------------------ |
-| System Inventory     | Completed          |
-| Audit Scope Document | Completed          |
-| Data Flow Diagram    | Completed          |
-| Static Website       | Deployment Pending |
+| Deliverable          | Status    |
+| -------------------- | --------- |
+| System Inventory     | Completed |
+| Audit Scope Document | Completed |
+| Data Flow Diagram    | Completed |
+| Static Website       | Completed |
 
 ## Project Documentation
 
@@ -34,7 +34,7 @@ serving 40,000 borrowers.
 
 ## Live Website
 
-GitHub Pages deployment pending.
+[View MicroLend Audit Readiness Website](https://ahmadsami04.github.io/microfinance-iso27001-audit/)
 
 ## Tools and Technologies
 
