@@ -47,12 +47,31 @@ audit readiness.
 The diagram illustrates borrower data movement,
 system interactions and security trust boundaries.
 
+## Task 2 - STRIDE Threat Modelling and Risk Ranking
+
+| Document                                   | Description                                                                     |
+| ------------------------------------------ | ------------------------------------------------------------------------------- |
+| [STRIDE Risk Register](risk-register.html) | Threat identification, risk scoring, ranking rationale and treatment priorities |
+
+### Risk Assessment Overview
+
+| Risk Level | Number of Risks |
+| ---------- | --------------: |
+| Critical   |               2 |
+| High       |               9 |
+| Medium     |               1 |
+| Low        |               0 |
+| Total      |              12 |
+
+The assessment covers all six STRIDE categories and
+all six system components identified during Task 1.
+
 ## Project Roadmap
 
 | Task | Deliverable                                  | Status    |
 | ---- | -------------------------------------------- | --------- |
 | 1    | Audit Scope and System Inventory             | Completed |
-| 2    | STRIDE Threat Modelling and Risk Ranking     | Pending   |
+| 2    | STRIDE Threat Modelling and Risk Ranking     | Completed |
 | 3    | ISO 27001 Annex A Control Mapping            | Pending   |
 | 4    | Evidence Collection Pack                     | Pending   |
 | 5    | Executive Summary and Audit Readiness Report | Pending   |

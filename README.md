@@ -25,12 +25,26 @@ serving 40,000 borrowers.
 | Data Flow Diagram    | Completed |
 | Static Website       | Completed |
 
+## Task 2 - STRIDE Threat Modelling and Risk Ranking
+
+| Deliverable                      | Status    |
+| -------------------------------- | --------- |
+| STRIDE Threat Identification     | Completed |
+| Likelihood and Impact Assessment | Completed |
+| Risk Score Calculation           | Completed |
+| Ranking Rationale                | Completed |
+| Risk Prioritization              | Completed |
+
+A total of 12 threats have been identified across all
+six STRIDE categories using a 5 x 5 risk scoring matrix.
+
 ## Project Documentation
 
 - [System Inventory](inventory.md)
 - [Audit Scope](scope.md)
 - [Data Flow Diagram](data-flow-diagram.svg)
 - [Editable Draw.io Diagram](data-flow-diagram.drawio)
+- [STRIDE Risk Register](risk-register.md)
 
 ## Live Website
 
