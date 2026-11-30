@@ -72,9 +72,38 @@ all six system components identified during Task 1.
 | ---- | -------------------------------------------- | --------- |
 | 1    | Audit Scope and System Inventory             | Completed |
 | 2    | STRIDE Threat Modelling and Risk Ranking     | Completed |
-| 3    | ISO 27001 Annex A Control Mapping            | Pending   |
+| 3    | ISO 27001 Annex A Control Mapping            | Completed |
 | 4    | Evidence Collection Pack                     | Pending   |
 | 5    | Executive Summary and Audit Readiness Report | Pending   |
+
+## Task 3 - ISO 27001 Annex A Control Mapping
+
+| Document                                             | Description                                                                                |
+| ---------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| [Control Implementation Matrix](control-matrix.html) | Annex A controls, risk mitigation, implementation statuses and audit evidence requirements |
+
+### Control Assessment Overview
+
+| Assessment Metric         | Result |
+| ------------------------- | -----: |
+| Selected Annex A Controls |     20 |
+| Risks Mapped              |     12 |
+| Risk Mapping Coverage     |   100% |
+| Evidence Requirements     |     20 |
+
+### Simulated Implementation Status
+
+| Status          | Number of Controls |
+| --------------- | -----------------: |
+| Implemented     |                  1 |
+| Partial         |                 14 |
+| Not Implemented |                  5 |
+| Total           |                 20 |
+
+All implementation statuses represent fictional
+assessment conditions rather than verified audit
+findings. Evidence collection will be performed
+during Task 4.
 
 ## Assessment Objectives
 

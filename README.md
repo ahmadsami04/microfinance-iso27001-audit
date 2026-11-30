@@ -38,6 +38,23 @@ serving 40,000 borrowers.
 A total of 12 threats have been identified across all
 six STRIDE categories using a 5 x 5 risk scoring matrix.
 
+## Task 3 - ISO 27001 Annex A Control Mapping
+
+| Deliverable                      | Status    |
+| -------------------------------- | --------- |
+| Annex A Control Selection        | Completed |
+| Risk-to-Control Mapping          | Completed |
+| Risk Mitigation Explanations     | Completed |
+| Implementation Status Assessment | Completed |
+| Audit Evidence Requirements      | Completed |
+| Control Implementation Matrix    | Completed |
+
+A total of 20 ISO/IEC 27001:2022 Annex A controls
+have been mapped to all 12 identified risks.
+
+Implementation statuses are simulated, and evidence
+requirements provide the foundation for Task 4.
+
 ## Project Documentation
 
 - [System Inventory](inventory.md)
@@ -45,6 +62,7 @@ six STRIDE categories using a 5 x 5 risk scoring matrix.
 - [Data Flow Diagram](data-flow-diagram.svg)
 - [Editable Draw.io Diagram](data-flow-diagram.drawio)
 - [STRIDE Risk Register](risk-register.md)
+- [Control Implementation Matrix](control-matrix.md)
 
 ## Live Website
 
