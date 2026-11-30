@@ -232,7 +232,38 @@ The rankings represent estimated inherent risks within
 a fictional environment. Residual risks will require
 reassessment after relevant controls are evaluated.
 
-## 8. References
+## 8. ISO 27001 Annex A Control Mapping
+
+The following table links the identified STRIDE risks
+to relevant ISO/IEC 27001:2022 Annex A controls
+selected during Task 3.
+
+| Risk ID | Mapped Annex A Controls                                               |
+| ------- | --------------------------------------------------------------------- |
+| R-01    | A.5.16, A.5.17, A.8.5                                                 |
+| R-02    | A.5.19, A.5.20, A.8.5, A.8.24, A.8.26                                 |
+| R-03    | A.8.26, A.8.29                                                        |
+| R-04    | A.5.18, A.5.33, A.8.2, A.8.15, A.8.24, A.8.26                         |
+| R-05    | A.5.20, A.5.33, A.8.15                                                |
+| R-06    | A.5.33, A.8.15, A.8.16                                                |
+| R-07    | A.5.15, A.5.17, A.5.18, A.5.34, A.8.3, A.8.12, A.8.20, A.8.24, A.8.29 |
+| R-08    | A.5.34, A.8.1, A.8.12, A.8.24, A.8.29                                 |
+| R-09    | A.8.6, A.8.16, A.8.20                                                 |
+| R-10    | A.8.6, A.8.16, A.8.20                                                 |
+| R-11    | A.5.15, A.5.16, A.5.18, A.8.2, A.8.3, A.8.5, A.8.16, A.8.26, A.8.29   |
+| R-12    | A.5.15, A.5.18, A.8.2, A.8.3, A.8.16, A.8.26, A.8.29                  |
+
+All 12 risks are mapped to relevant security controls.
+
+Detailed mitigation explanations, simulated implementation
+statuses and audit evidence requirements are documented
+in the [Control Implementation Matrix](control-matrix.md).
+
+The original inherent risk scores remain unchanged.
+Control mapping does not establish control effectiveness
+or verified residual risk reduction.
+
+## 9. References
 
 - [Microsoft Threat Modeling](https://learn.microsoft.com/azure/security/develop/threat-modeling-tool-threats)
 - [OWASP Threat Modeling Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html)
