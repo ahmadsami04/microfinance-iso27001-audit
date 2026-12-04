@@ -1,0 +1,107 @@
+{
+    "project": "MicroLend ISO 27001 Audit",
+    "algorithm": "SHA-256",
+    "artifact_count": 20,
+    "artifacts": [
+        {
+            "evidence_id": "EV-01",
+            "filename": "EV-01-access-control-policy.md",
+            "sha256": "658f2d10c5aaa3f9f3eb86ec74ae623cec879b57500355d9ff83963fd00c3c1c"
+        },
+        {
+            "evidence_id": "EV-02",
+            "filename": "EV-02-account-inventory.md",
+            "sha256": "5e899f897f0272397f4fd3b0ffc063212b37de468e371630d4b5d342d26aef90"
+        },
+        {
+            "evidence_id": "EV-03",
+            "filename": "EV-03-password-policy.md",
+            "sha256": "8bc3d941795da5b05f8c6bee802d6333c23cbece451dc095ace8f6a929ad49a8"
+        },
+        {
+            "evidence_id": "EV-04",
+            "filename": "EV-04-access-rights-review.md",
+            "sha256": "908c06cbcb60ced18d53532e20abc1eb17b3460ba50b28ce40b1d0ce59b6e3b2"
+        },
+        {
+            "evidence_id": "EV-05",
+            "filename": "EV-05-supplier-security-assessment.md",
+            "sha256": "7eb91bf3a9baa3076812414e72caa0529736e5b5a23f46639fc24f8295a92e5d"
+        },
+        {
+            "evidence_id": "EV-06",
+            "filename": "EV-06-supplier-security-agreement.md",
+            "sha256": "8288612669a9d714de1580c416fea2f63a78a484a91107dcccdced06e825b69b"
+        },
+        {
+            "evidence_id": "EV-07",
+            "filename": "EV-07-record-protection.md",
+            "sha256": "891993111e7de33d667da0a5566e3eae8933a4d6385ac74d92ceafb1e9a5e49a"
+        },
+        {
+            "evidence_id": "EV-08",
+            "filename": "EV-08-privacy-policy.md",
+            "sha256": "334dcecb21ed2107dc06a51821b719272b7a44ce83814cba558a2951990cb36d"
+        },
+        {
+            "evidence_id": "EV-09",
+            "filename": "EV-09-mobile-security.md",
+            "sha256": "982351f73c77e6478a16090cf803abc9a86c8764b6a8a941b7fbdbd3693c82f7"
+        },
+        {
+            "evidence_id": "EV-10",
+            "filename": "EV-10-privileged-access-review.md",
+            "sha256": "2106eeb11f1857006f91aefc3a3f1f6940fca504d785017cea65c31265c4a81f"
+        },
+        {
+            "evidence_id": "EV-11",
+            "filename": "EV-11-access-restriction.md",
+            "sha256": "1bcf1fd38adf1b4bd42b582dbd97fed2e0115b0fa3a7da5cb142ba68222e0309"
+        },
+        {
+            "evidence_id": "EV-12",
+            "filename": "EV-12-secure-authentication.md",
+            "sha256": "6dc8f28379ac74a665c8a6e1911acdc625b1b35ccea23df61fd8d458deb4c635"
+        },
+        {
+            "evidence_id": "EV-13",
+            "filename": "EV-13-capacity-management.md",
+            "sha256": "1ebab389affdc84445b979ff2b81ea182597abf8293032fdaf3a7a1526de72bb"
+        },
+        {
+            "evidence_id": "EV-14",
+            "filename": "EV-14-data-leakage-prevention.md",
+            "sha256": "6bf26946b627396823561b175160967deeeabdbd9905d23cad69d51867ea8a87"
+        },
+        {
+            "evidence_id": "EV-15",
+            "filename": "EV-15-logging-assessment.md",
+            "sha256": "d293fca711257cd985879ad811ba19e5c87ab325121da0f606e6c4c735ffb7a6"
+        },
+        {
+            "evidence_id": "EV-16",
+            "filename": "EV-16-monitoring-activities.md",
+            "sha256": "afee6d6fd15f73fec068df78f54cefc5f98d789844a6f3c54afb7234c1a163a1"
+        },
+        {
+            "evidence_id": "EV-17",
+            "filename": "EV-17-network-security.md",
+            "sha256": "237ca2cc05eea20d271b2f390fa8a33d913f3cce8cb1d1abceac41a45298eabd"
+        },
+        {
+            "evidence_id": "EV-18",
+            "filename": "EV-18-cryptography-assessment.md",
+            "sha256": "4e3bfbee00f5078f04d42a53fa5f1485915d242a9ef1b8237984c1e30c4305cf"
+        },
+        {
+            "evidence_id": "EV-19",
+            "filename": "EV-19-application-security-requirements.md",
+            "sha256": "850b1315038833bc1ba63a2a2d794a5c5b2b1e6f29ff50f9e46e82d1405b4be0"
+        },
+        {
+            "evidence_id": "EV-20",
+            "filename": "EV-20-security-test-report.md",
+            "sha256": "c4d0cd41dad5dba465dc0c4c9d018070c031522af64125ab2b25d195d8a39273"
+        }
+    ]
+}

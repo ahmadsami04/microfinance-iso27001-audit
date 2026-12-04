@@ -73,7 +73,7 @@ all six system components identified during Task 1.
 | 1    | Audit Scope and System Inventory             | Completed |
 | 2    | STRIDE Threat Modelling and Risk Ranking     | Completed |
 | 3    | ISO 27001 Annex A Control Mapping            | Completed |
-| 4    | Evidence Collection Pack                     | Pending   |
+| 4    | Evidence Collection Pack                     | completed |
 | 5    | Executive Summary and Audit Readiness Report | Pending   |
 
 ## Task 3 - ISO 27001 Annex A Control Mapping
@@ -104,6 +104,34 @@ All implementation statuses represent fictional
 assessment conditions rather than verified audit
 findings. Evidence collection will be performed
 during Task 4.
+
+## Task 4 - Evidence Collection Pack
+
+| Document                                       | Description                                                                         |
+| ---------------------------------------------- | ----------------------------------------------------------------------------------- |
+| [Evidence Collection Pack](evidence-pack.html) | Sample evidence artifacts, SHA-256 integrity manifest and Python verification tools |
+
+### Evidence Collection Overview
+
+| Assessment Metric            | Result |
+| ---------------------------- | ------ |
+| Evidence Artifacts           | 20     |
+| Annex A Controls Covered     | 20     |
+| Related Risks Covered        | 12     |
+| SHA-256 Hashes Generated     | 20     |
+| Integrity Tests Passed       | 6/6    |
+| Final Integrity Verification | PASSED |
+
+The evidence verification script successfully
+detects modified, missing and unexpected evidence
+artifacts and invalid integrity manifests.
+
+All 20 original artifacts passed final verification.
+
+The evidence artifacts are fictional, while the
+integrity verification tests were actually executed.
+
+---
 
 ## Assessment Objectives
 

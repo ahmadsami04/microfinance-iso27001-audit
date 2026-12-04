@@ -55,6 +55,27 @@ have been mapped to all 12 identified risks.
 Implementation statuses are simulated, and evidence
 requirements provide the foundation for Task 4.
 
+## Task 4 - Evidence Collection Pack
+
+| Deliverable                    | Status    |
+| ------------------------------ | --------- |
+| Sample Evidence Artifacts      | Completed |
+| Evidence Register              | Completed |
+| SHA-256 Integrity Manifest     | Completed |
+| Python Hash Generator          | Completed |
+| Python Verification Script     | Completed |
+| Integrity Verification Testing | Completed |
+| Verification Results Report    | Completed |
+
+A total of 20 fictional evidence artifacts have
+been mapped to the 20 selected Annex A controls.
+
+All six integrity verification tests passed,
+including modified and missing file detection.
+
+The original evidence collection passed final
+verification with exit code 0.
+
 ## Project Documentation
 
 - [System Inventory](inventory.md)
@@ -63,6 +84,12 @@ requirements provide the foundation for Task 4.
 - [Editable Draw.io Diagram](data-flow-diagram.drawio)
 - [STRIDE Risk Register](risk-register.md)
 - [Control Implementation Matrix](control-matrix.md)
+- [Evidence Collection Pack](evidence/README.md)
+- [Evidence Register](evidence/evidence-register.md)
+- [SHA-256 Integrity Manifest](evidence/hash-manifest.json)
+- [Integrity Verification Results](evidence/verification-results.md)
+- [Python Hash Generator](scripts/generate_hashes.py)
+- [Python Verification Script](scripts/verify_hashes.py)
 
 ## Live Website
 
@@ -77,6 +104,8 @@ requirements provide the foundation for Task 4.
 - GitHub
 - GitHub Pages
 - Jekyll
+- Python
+- SHA-256
 
 ## Disclaimer
 

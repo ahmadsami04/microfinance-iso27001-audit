@@ -1,72 +1,167 @@
-# MicroLend - Evidence Collection Pack
+---
+title: Evidence Collection Documentation
+---
 
-## 1. Purpose
+# MicroLend Evidence Collection Pack
 
-This evidence collection pack supports the ISO/IEC
-27001:2022 Annex A control implementation matrix
-developed during Task 3.
+## 1. Overview
 
-The pack contains sample audit artifacts linked to
-selected security controls and identified risks.
+This evidence collection pack supports the
+MicroLend ISO/IEC 27001:2022 audit assessment.
 
-## 2. Evidence Classification
+It contains 20 sample evidence artifacts mapped
+to the 20 Annex A controls selected in Task 3.
 
-All artifacts are fictional and created for educational
-and simulated audit assessment purposes.
+All evidence artifacts are fictional assessment
+materials or proposed remediation templates.
 
-No real borrower information, production credentials
-or confidential organizational data is included.
+## 2. Evidence Collection Objectives
 
-Evidence is classified as follows:
+- Maintain traceability between risks and controls.
+- Identify evidence owners and associated processes.
+- Document sample evidence and implementation gaps.
+- Establish evidence integrity using SHA-256.
+- Detect unauthorized evidence modifications.
+- Support audit readiness assessment.
 
-- Implemented: Sample evidence representing an assumed
-  implemented control.
-- Partial: Sample evidence showing existing measures
-  and outstanding implementation gaps.
-- Not Implemented: Proposed templates or remediation
-  examples representing future implementation.
+## 3. Evidence Collection Summary
 
-Sample artifacts do not establish actual ISO 27001
-compliance or verified control effectiveness.
+| Metric                         | Total |
+| ------------------------------ | ----- |
+| Evidence artifacts             | 20    |
+| Mapped Annex A controls        | 20    |
+| Related security risks         | 12    |
+| Implemented controls           | 1     |
+| Partially implemented controls | 14    |
+| Not implemented controls       | 5     |
+| SHA-256 hashes                 | 20    |
+| Successful integrity tests     | 6     |
 
-## 3. Evidence Traceability
+## 4. Evidence Documentation
 
-Each artifact includes:
+- [Evidence Register](evidence-register.html)
+- [SHA-256 Integrity Manifest](hash-manifest.json)
+- [Integrity Verification Results](verification-results.html)
+- [Annex A Control Matrix](../control-matrix.html)
+- [STRIDE Risk Register](../risk-register.html)
+- [Return to Evidence Pack](../evidence-pack.html)
 
-- Unique evidence ID
-- Associated Annex A control
-- Related risk IDs
-- Responsible evidence owner
-- Associated business or security process
-- Implementation status
-- Sample evidence content
-- Verification requirements
+## 5. Evidence Collection Methodology
 
-Evidence IDs correspond to EV-01 through EV-20
-in the existing control implementation matrix.
+Evidence artifacts were developed using the
+evidence requirements documented in the Task 3
+control matrix.
 
-## 4. Evidence Integrity
+Each artifact identifies:
 
-SHA-256 hashes will be generated for each sample
-artifact and recorded in SHA256SUMS.txt.
+- Unique evidence ID.
+- Associated Annex A control.
+- Related security risks.
+- Evidence owner.
+- Associated process.
+- Implementation status.
+- Verification procedure.
+- Evidence limitations.
 
-A Python verification script will compare the
-current file hashes against the recorded values
-to identify modified or missing evidence files.
+Controls marked Not Implemented are supported
+by proposed remediation templates rather than
+claims of successful implementation.
 
-Hash verification establishes file integrity
-against the recorded manifest. It does not
-independently establish evidence authenticity
-or control effectiveness.
+## 6. SHA-256 Integrity Verification
 
-## 5. Evidence Register
+The integrity manifest contains the original
+SHA-256 hash of each of the 20 evidence artifacts.
 
-The evidence register will document all sample
-artifacts and their associated controls.
+To verify the evidence collection, open a terminal
+in the project root and execute:
 
-## 6. Related Documentation
+```powershell
+py scripts/verify_hashes.py
+```
 
-- [Control Implementation Matrix](../control-matrix.md)
-- [STRIDE Risk Register](../risk-register.md)
-- [System Inventory](../inventory.md)
-- [Audit Scope](../scope.md)
+On systems where Python is available through
+the python3 command, execute:
+
+```bash
+python3 scripts/verify_hashes.py
+```
+
+On Windows PowerShell, check the exit code:
+
+```powershell
+$LASTEXITCODE
+```
+
+| Exit Code | Meaning                       |
+| --------- | ----------------------------- |
+| 0         | Integrity verification passed |
+| 1         | Integrity verification failed |
+
+The verification script detects:
+
+- Modified evidence files.
+- Missing evidence files.
+- Unexpected EV-prefixed Markdown artifacts.
+- Invalid or missing integrity manifests.
+- Duplicate or invalid manifest entries.
+
+## 7. Hash Generation
+
+The original integrity baseline was generated using:
+
+```powershell
+py scripts/generate_hashes.py
+```
+
+The generator prevents accidental overwriting
+of an existing integrity manifest.
+
+Baseline replacement must be reviewed and
+authorized before generating new hashes.
+
+Do not regenerate hashes simply to resolve
+an integrity verification failure.
+
+## 8. Integrity Testing Results
+
+| Test Scenario                  | Exit Code | Test Outcome |
+| ------------------------------ | --------- | ------------ |
+| Original evidence verification | 0         | PASS         |
+| Modified evidence file         | 1         | PASS         |
+| Missing evidence file          | 1         | PASS         |
+| Unexpected evidence artifact   | 1         | PASS         |
+| Invalid manifest               | 1         | PASS         |
+| Final restoration verification | 0         | PASS         |
+
+All six tests were executed successfully.
+
+The original evidence collection was restored
+and all 20 artifacts passed final verification.
+
+## 9. Evidence Handling Requirements
+
+- Preserve original evidence files.
+- Restrict unauthorized evidence modifications.
+- Maintain a trusted integrity manifest.
+- Investigate integrity verification failures.
+- Document approved evidence changes.
+- Maintain consistent LF line endings.
+
+The integrity manifest covers EV-01 through EV-20.
+Supporting documentation is outside this hash scope.
+
+## 10. Assessment Limitations
+
+All sample evidence artifacts are fictional.
+No actual borrower information, confidential
+records or production credentials are included.
+
+The integrity tests were actually executed
+against the local evidence collection.
+
+Evidence integrity does not establish actual
+control effectiveness or ISO 27001 compliance.
+
+SHA-256 verification depends on a trusted
+integrity manifest and does not independently
+establish evidence authenticity.

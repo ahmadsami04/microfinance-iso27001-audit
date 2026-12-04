@@ -1,0 +1,4 @@
+# Preserve consistent line endings for evidence integrity
+evidence/*.md text eol=lf
+evidence/*.json text eol=lf
+scripts/*.py text eol=lf
