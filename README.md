@@ -76,6 +76,30 @@ including modified and missing file detection.
 The original evidence collection passed final
 verification with exit code 0.
 
+## Task 5 - Executive Summary and Audit Readiness Report
+
+| Deliverable                       | Status    |
+| --------------------------------- | --------- |
+| Board-Level Executive Summary     | Completed |
+| Audit Scope Summary               | Completed |
+| Key Business Risk Assessment      | Completed |
+| Control Implementation Assessment | Completed |
+| Evidence Assessment               | Completed |
+| Audit Readiness Assessment        | Completed |
+| Remediation Action Plan           | Completed |
+| Board Recommendations             | Completed |
+
+The final report consolidates the findings
+from all previous project tasks.
+
+Remediation actions have been documented
+for all 19 incomplete security controls.
+
+The fictional organization is assessed as
+not yet ready for a formal certification audit.
+
+[View the Live Executive Summary and Audit Readiness Report](https://ahmadsami04.github.io/microfinance-iso27001-audit/audit-readiness-report.html)
+
 ## Project Documentation
 
 - [System Inventory](inventory.md)
@@ -90,6 +114,7 @@ verification with exit code 0.
 - [Integrity Verification Results](evidence/verification-results.md)
 - [Python Hash Generator](scripts/generate_hashes.py)
 - [Python Verification Script](scripts/verify_hashes.py)
+- [Executive Summary and Audit Readiness Report](audit-readiness-report.md)
 
 ## Live Website
 

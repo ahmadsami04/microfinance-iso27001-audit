@@ -74,7 +74,7 @@ all six system components identified during Task 1.
 | 2    | STRIDE Threat Modelling and Risk Ranking     | Completed |
 | 3    | ISO 27001 Annex A Control Mapping            | Completed |
 | 4    | Evidence Collection Pack                     | completed |
-| 5    | Executive Summary and Audit Readiness Report | Pending   |
+| 5    | Executive Summary and Audit Readiness Report | Completed |
 
 ## Task 3 - ISO 27001 Annex A Control Mapping
 
@@ -130,6 +130,37 @@ All 20 original artifacts passed final verification.
 
 The evidence artifacts are fictional, while the
 integrity verification tests were actually executed.
+
+---
+
+## Task 5 - Executive Summary and Audit Readiness Report
+
+| Document                                                                    | Description                                                                                        |
+| --------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| [Executive Summary and Audit Readiness Report](audit-readiness-report.html) | Board-level assessment, business risks, control status and prioritized remediation recommendations |
+
+### Final Audit Readiness Overview
+
+| Assessment Metric              | Result        |
+| ------------------------------ | ------------- |
+| Identified Security Risks      | 12            |
+| Critical Risks                 | 2             |
+| High Risks                     | 9             |
+| Selected Annex A Controls      | 20            |
+| Controls Requiring Improvement | 19            |
+| Sample Evidence Artifacts      | 20            |
+| Integrity Tests Passed         | 6/6           |
+| Remediation Actions Documented | 19            |
+| Overall Audit Readiness        | NOT YET READY |
+
+The assessment documentation is complete.
+However, the fictional organization requires
+significant security improvements before
+proceeding with a formal certification audit.
+
+The final report provides management with
+prioritized remediation actions, proposed
+responsibilities and business recommendations.
 
 ---
 
